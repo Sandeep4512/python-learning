@@ -1,0 +1,2 @@
+Data type : Int , float, boolean, String
+data structure : List, Dict, set ,Tuple 
